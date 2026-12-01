@@ -1,5 +1,5 @@
 networks:
-  web:
+  proxy_apps:
     external: true
 
 services:
@@ -16,7 +16,7 @@ services:
     volumes:
       - notes-iut-data:/app/data
     networks:
-      - web
+      - proxy_apps
     restart: unless-stopped
     cap_drop:
       - ALL
