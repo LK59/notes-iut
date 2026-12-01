@@ -4,6 +4,9 @@ networks:
 
 services:
   notes-iut:
+    labels:
+      # image construite ici : pas de recherche de mise à jour dans Dockhand
+      dockhand.update: "false"
     build:
       context: .
       dockerfile: Dockerfile
